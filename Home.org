@@ -2,8 +2,8 @@
 
 Mi nombre es Luisa Fernanda Parra Cabrera y mi ID: 932673
 
-Este espacio en GitHub Wiki está dedicado a la documentación del desarrollo de mi proyecto:
- * Plataforma de gestión de tareas y proyectos 
+Este espacio en GitHub Wiki está dedicado a la documentación del desarrollo de mi proyecto: 
+*Plataforma de gestión de tareas y proyectos*
 
 Aquí encontrarás información detallada sobre:
 

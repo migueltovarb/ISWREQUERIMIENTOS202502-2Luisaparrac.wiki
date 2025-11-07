@@ -1,1 +1,18 @@
-Welcome to the ISWREQUERIMIENTOS202502-2Luisaparrac wiki!
+** Inicio
+
+Mi nombre es Luisa Fernanda Parra Cabrera y mi ID: 932673
+
+Este espacio en GitHub Wiki está dedicado a la documentación del desarrollo de mi proyecto:
+ * Plataforma de gestión de tareas y proyectos 
+
+Aquí encontrarás información detallada sobre:
+
+-La descripción general del software.
+
+-Las historias de usuario que guían el desarrollo.
+
+-Los modelos de datos y diagramas asociados.
+
+-Los avances y reportes del proyecto.
+
+

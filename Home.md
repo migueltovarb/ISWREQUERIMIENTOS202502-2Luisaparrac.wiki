@@ -18,12 +18,12 @@ La plataforma está orientada a mejorar la **eficiencia organizacional**, reduci
 
 ---
 
-## 🎯 Objetivo General  
+## Objetivo General  
 Digitalizar y centralizar la gestión de proyectos institucionales o empresariales, promoviendo una comunicación fluida entre los diferentes actores, garantizando **eficiencia operativa, control de avances y cumplimiento de objetivos** mediante una interfaz segura, moderna y de fácil uso.  
 
 ---
 
-## ⚙️ Funcionalidades Principales  
+## Funcionalidades Principales  
 - Creación, edición y seguimiento de proyectos y tareas.  
 - Asignación de responsables y control de plazos.  
 - Envío automático de notificaciones y recordatorios.  
